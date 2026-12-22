@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Rust
+target/
+*.exe
+
+# Editor
+.vscode/
+
+# Windows
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Linux
+*~
+.Trash-*
+
+# macOS
+.DS_Store
